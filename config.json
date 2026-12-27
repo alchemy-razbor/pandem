@@ -181,10 +181,57 @@
           "time": 195.0,
           "question": "Почему на обложке имя «Пандем», если читатели выносят из книги историю про людей?",
           "anchor": "Давайте остановимся уже на пороге книги и присмотримся к самой",
-          "shortSrc": "media/shorts/circle_01.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c01/audio.m4a",
+            "duration": 112.45,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c01/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c01/s01.webp",
+                "depth": "media/short_decks/c01/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.07,
+                "src": "media/short_decks/c01/s02.webp",
+                "depth": "media/short_decks/c01/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.15,
+                "src": "media/short_decks/c01/s03.webp",
+                "depth": "media/short_decks/c01/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.22,
+                "src": "media/short_decks/c01/s04.webp",
+                "depth": "media/short_decks/c01/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.3,
+                "src": "media/short_decks/c01/s05.webp",
+                "depth": "media/short_decks/c01/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.38,
+                "src": "media/short_decks/c01/s06.webp",
+                "depth": "media/short_decks/c01/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -380,10 +427,63 @@
           "time": 84.28,
           "question": "Почему вторжение начинается 29 февраля с электрички, мальчика с автоматом и старухи без света?",
           "anchor": "Заметьте, как тихо и почти по-домашнему начинается глобальный переворот в",
-          "shortSrc": "media/shorts/circle_02.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c02/audio.m4a",
+            "duration": 148.54,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c02/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c02/s01.webp",
+                "depth": "media/short_decks/c02/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.79,
+                "src": "media/short_decks/c02/s02.webp",
+                "depth": "media/short_decks/c02/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.58,
+                "src": "media/short_decks/c02/s03.webp",
+                "depth": "media/short_decks/c02/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.37,
+                "src": "media/short_decks/c02/s04.webp",
+                "depth": "media/short_decks/c02/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.17,
+                "src": "media/short_decks/c02/s05.webp",
+                "depth": "media/short_decks/c02/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.96,
+                "src": "media/short_decks/c02/s06.webp",
+                "depth": "media/short_decks/c02/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 128.75,
+                "src": "media/short_decks/c02/s07.webp",
+                "depth": "media/short_decks/c02/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c03_ch01_1",
@@ -391,10 +491,57 @@
           "time": 255.58,
           "question": "Почему Пандем приходит к Киму не как бог с небес, а как пятнадцатилетний мальчик, просящий дружбы?",
           "anchor": "Всемогущая сила, способная остановить рак и вырвать человека из горящего",
-          "shortSrc": "media/shorts/circle_03.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c03/audio.m4a",
+            "duration": 118.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c03/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c03/s01.webp",
+                "depth": "media/short_decks/c03/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.16,
+                "src": "media/short_decks/c03/s02.webp",
+                "depth": "media/short_decks/c03/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.31,
+                "src": "media/short_decks/c03/s03.webp",
+                "depth": "media/short_decks/c03/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.47,
+                "src": "media/short_decks/c03/s04.webp",
+                "depth": "media/short_decks/c03/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.62,
+                "src": "media/short_decks/c03/s05.webp",
+                "depth": "media/short_decks/c03/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.78,
+                "src": "media/short_decks/c03/s06.webp",
+                "depth": "media/short_decks/c03/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -575,10 +722,57 @@
           "time": 183.98,
           "question": "Зачем люди так легко отдают свободу доброму опекуну — и можно ли их за это судить?",
           "anchor": "Легко осуждать героев со стороны, сидя в безопасности. Но вспомните",
-          "shortSrc": "media/shorts/circle_04.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 101.45,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c04/s01.webp",
+                "depth": "media/short_decks/c04/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.24,
+                "src": "media/short_decks/c04/s02.webp",
+                "depth": "media/short_decks/c04/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.48,
+                "src": "media/short_decks/c04/s03.webp",
+                "depth": "media/short_decks/c04/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.73,
+                "src": "media/short_decks/c04/s04.webp",
+                "depth": "media/short_decks/c04/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.97,
+                "src": "media/short_decks/c04/s05.webp",
+                "depth": "media/short_decks/c04/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.21,
+                "src": "media/short_decks/c04/s06.webp",
+                "depth": "media/short_decks/c04/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c05_ch02_1",
@@ -586,10 +780,57 @@
           "time": 210.46,
           "question": "Почему профессионал оказывается сломан раньше всех, когда его труд больше не нужен?",
           "anchor": "Но уже в самом начале этой светлой сказки проступает первая",
-          "shortSrc": "media/shorts/circle_05.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c05/audio.m4a",
+            "duration": 139.09,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c05/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c05/s01.webp",
+                "depth": "media/short_decks/c05/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 31.52,
+                "src": "media/short_decks/c05/s02.webp",
+                "depth": "media/short_decks/c05/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.03,
+                "src": "media/short_decks/c05/s03.webp",
+                "depth": "media/short_decks/c05/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.55,
+                "src": "media/short_decks/c05/s04.webp",
+                "depth": "media/short_decks/c05/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.06,
+                "src": "media/short_decks/c05/s05.webp",
+                "depth": "media/short_decks/c05/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 117.58,
+                "src": "media/short_decks/c05/s06.webp",
+                "depth": "media/short_decks/c05/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -770,10 +1011,57 @@
           "time": 146.3,
           "question": "«Сваха или кукловод?»: почему Лерка отвергает идеального мужчину, которого ей привёл Пандем?",
           "anchor": "Казалось бы, что плохого в том, что добрый друг помогает",
-          "shortSrc": "media/shorts/circle_08.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c08/audio.m4a",
+            "duration": 127.08,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c08/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c08/s01.webp",
+                "depth": "media/short_decks/c08/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.51,
+                "src": "media/short_decks/c08/s02.webp",
+                "depth": "media/short_decks/c08/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.03,
+                "src": "media/short_decks/c08/s03.webp",
+                "depth": "media/short_decks/c08/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.54,
+                "src": "media/short_decks/c08/s04.webp",
+                "depth": "media/short_decks/c08/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.05,
+                "src": "media/short_decks/c08/s05.webp",
+                "depth": "media/short_decks/c08/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.57,
+                "src": "media/short_decks/c08/s06.webp",
+                "depth": "media/short_decks/c08/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c06_ch03_1",
@@ -781,10 +1069,63 @@
           "time": 236.76,
           "question": "Как «третий в постели» разрушает семью, даже никому не изменяя и желая только добра?",
           "anchor": "Никто никому не изменяет, никто не повышает голос, а в",
-          "shortSrc": "media/shorts/circle_06.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c06/audio.m4a",
+            "duration": 107.16,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c06/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c06/s01.webp",
+                "depth": "media/short_decks/c06/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.88,
+                "src": "media/short_decks/c06/s02.webp",
+                "depth": "media/short_decks/c06/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.76,
+                "src": "media/short_decks/c06/s03.webp",
+                "depth": "media/short_decks/c06/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.64,
+                "src": "media/short_decks/c06/s04.webp",
+                "depth": "media/short_decks/c06/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.52,
+                "src": "media/short_decks/c06/s05.webp",
+                "depth": "media/short_decks/c06/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.4,
+                "src": "media/short_decks/c06/s06.webp",
+                "depth": "media/short_decks/c06/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.28,
+                "src": "media/short_decks/c06/s07.webp",
+                "depth": "media/short_decks/c06/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -965,10 +1306,57 @@
           "time": 228.34,
           "question": "Есть ли у доброго Пандема «кнут» — и что остаётся от совести, когда чужой взгляд присутствует при рождении твоих мыслей?",
           "anchor": "Посмотрите на то, что только что произошло с Алексом, с",
-          "shortSrc": "media/shorts/circle_07.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c07/audio.m4a",
+            "duration": 121.88,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c07/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c07/s01.webp",
+                "depth": "media/short_decks/c07/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.65,
+                "src": "media/short_decks/c07/s02.webp",
+                "depth": "media/short_decks/c07/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.29,
+                "src": "media/short_decks/c07/s03.webp",
+                "depth": "media/short_decks/c07/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.94,
+                "src": "media/short_decks/c07/s04.webp",
+                "depth": "media/short_decks/c07/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.59,
+                "src": "media/short_decks/c07/s05.webp",
+                "depth": "media/short_decks/c07/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.23,
+                "src": "media/short_decks/c07/s06.webp",
+                "depth": "media/short_decks/c07/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1184,10 +1572,57 @@
           "time": 278.16,
           "question": "Что происходит с человеком, когда его желания исполняются — и почему восьмилетний Ромка называет желания «сутью»?",
           "anchor": "Остановитесь на секунду возле этого ночного костра и прислушайтесь к",
-          "shortSrc": "media/shorts/circle_10.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c10/audio.m4a",
+            "duration": 114.24,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c10/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c10/s01.webp",
+                "depth": "media/short_decks/c10/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.37,
+                "src": "media/short_decks/c10/s02.webp",
+                "depth": "media/short_decks/c10/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.75,
+                "src": "media/short_decks/c10/s03.webp",
+                "depth": "media/short_decks/c10/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.12,
+                "src": "media/short_decks/c10/s04.webp",
+                "depth": "media/short_decks/c10/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.49,
+                "src": "media/short_decks/c10/s05.webp",
+                "depth": "media/short_decks/c10/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.87,
+                "src": "media/short_decks/c10/s06.webp",
+                "depth": "media/short_decks/c10/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1378,10 +1813,69 @@
           "time": 124.64,
           "question": "Почему идеальные «дети Пандема» вырастают одновременно безвольными и агрессивными — и как смерть превращается в игру?",
           "anchor": "В этих главах мы впервые видим пугающий портрет детей, выросших",
-          "shortSrc": "media/shorts/circle_11.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 121.86,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c11/s01.webp",
+                "depth": "media/short_decks/c11/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.98,
+                "src": "media/short_decks/c11/s02.webp",
+                "depth": "media/short_decks/c11/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.97,
+                "src": "media/short_decks/c11/s03.webp",
+                "depth": "media/short_decks/c11/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.95,
+                "src": "media/short_decks/c11/s04.webp",
+                "depth": "media/short_decks/c11/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.93,
+                "src": "media/short_decks/c11/s05.webp",
+                "depth": "media/short_decks/c11/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.91,
+                "src": "media/short_decks/c11/s06.webp",
+                "depth": "media/short_decks/c11/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.89,
+                "src": "media/short_decks/c11/s07.webp",
+                "depth": "media/short_decks/c11/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.88,
+                "src": "media/short_decks/c11/s08.webp",
+                "depth": "media/short_decks/c11/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c12_ch06_1",
@@ -1389,10 +1883,63 @@
           "time": 157.1,
           "question": "Почему 90% «бунтарей-беспандемников» уходят не за свободой, а из обиды на Пандема?",
           "anchor": "А рядом — загадка Ларса и юной Юльки, бросающих вызов",
-          "shortSrc": "media/shorts/circle_12.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 127.85,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.84,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.67,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.51,
+                "src": "media/short_decks/c12/s04.webp",
+                "depth": "media/short_decks/c12/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.34,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.18,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.01,
+                "src": "media/short_decks/c12/s07.webp",
+                "depth": "media/short_decks/c12/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c09_ch06_2",
@@ -1400,10 +1947,63 @@
           "time": 244.96,
           "question": "Почему рядом с Пандемом человек перестаёт быть авторитетом даже для собственного сына — и что меняет сцена с орбитальным мусорщиком?",
           "anchor": "Ким так и не может найти слов для собственного сына,",
-          "shortSrc": "media/shorts/circle_09.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c09/audio.m4a",
+            "duration": 135.98,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c09/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c09/s01.webp",
+                "depth": "media/short_decks/c09/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.0,
+                "src": "media/short_decks/c09/s02.webp",
+                "depth": "media/short_decks/c09/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.99,
+                "src": "media/short_decks/c09/s03.webp",
+                "depth": "media/short_decks/c09/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.99,
+                "src": "media/short_decks/c09/s04.webp",
+                "depth": "media/short_decks/c09/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.99,
+                "src": "media/short_decks/c09/s05.webp",
+                "depth": "media/short_decks/c09/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.99,
+                "src": "media/short_decks/c09/s06.webp",
+                "depth": "media/short_decks/c09/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 117.98,
+                "src": "media/short_decks/c09/s07.webp",
+                "depth": "media/short_decks/c09/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1584,10 +2184,63 @@
           "time": 213.84,
           "question": "Посёлок Быстова и операция наживую (гл. 21): где кончается «человек-усилие» и начинается гордыня?",
           "anchor": "Это одна из самых сильных и спорных глав романа. С",
-          "shortSrc": "media/shorts/circle_13.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c13/audio.m4a",
+            "duration": 140.48,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c13/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c13/s01.webp",
+                "depth": "media/short_decks/c13/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.64,
+                "src": "media/short_decks/c13/s02.webp",
+                "depth": "media/short_decks/c13/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.28,
+                "src": "media/short_decks/c13/s03.webp",
+                "depth": "media/short_decks/c13/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.92,
+                "src": "media/short_decks/c13/s04.webp",
+                "depth": "media/short_decks/c13/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.56,
+                "src": "media/short_decks/c13/s05.webp",
+                "depth": "media/short_decks/c13/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.2,
+                "src": "media/short_decks/c13/s06.webp",
+                "depth": "media/short_decks/c13/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 121.84,
+                "src": "media/short_decks/c13/s07.webp",
+                "depth": "media/short_decks/c13/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1768,10 +2421,57 @@
           "time": 232.54,
           "question": "«Пригоршня зёрен»: Пандем — жертвенный Бог, ушедший ради нашей свободы, или холодный селекционер, забравший лучших?",
           "anchor": "После разговора в «белой башне» вся картина романа раскалывается надвое.",
-          "shortSrc": "media/shorts/circle_14.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c14/audio.m4a",
+            "duration": 132.73,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c14/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c14/s01.webp",
+                "depth": "media/short_decks/c14/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 30.45,
+                "src": "media/short_decks/c14/s02.webp",
+                "depth": "media/short_decks/c14/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.91,
+                "src": "media/short_decks/c14/s03.webp",
+                "depth": "media/short_decks/c14/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.36,
+                "src": "media/short_decks/c14/s04.webp",
+                "depth": "media/short_decks/c14/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.82,
+                "src": "media/short_decks/c14/s05.webp",
+                "depth": "media/short_decks/c14/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.27,
+                "src": "media/short_decks/c14/s06.webp",
+                "depth": "media/short_decks/c14/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1962,10 +2662,69 @@
           "time": 219.14,
           "question": "Почему Пандем уходит в «беседки» — и что ломается в его замысле в признании «Либо я люблю, либо избегаю ошибок»?",
           "anchor": "В этой ночной беседе исчезает прежний уютный мир романа. Уход",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 124.16,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.27,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.54,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.81,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.08,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.35,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.62,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 109.89,
+                "src": "media/short_decks/c17/s08.webp",
+                "depth": "media/short_decks/c17/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c18_ch09_1",
@@ -1973,10 +2732,63 @@
           "time": 251.24,
           "question": "Что такое Пандем на самом деле — Бог, ИИ, ноосфера или «адаптер», который мы сами очеловечиваем?",
           "anchor": "И сразу следом встаёт самый корневой вопрос, который всю ночь",
-          "shortSrc": "media/shorts/circle_18.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 133.84,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c18/s01.webp",
+                "depth": "media/short_decks/c18/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.69,
+                "src": "media/short_decks/c18/s02.webp",
+                "depth": "media/short_decks/c18/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.38,
+                "src": "media/short_decks/c18/s03.webp",
+                "depth": "media/short_decks/c18/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.07,
+                "src": "media/short_decks/c18/s04.webp",
+                "depth": "media/short_decks/c18/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.77,
+                "src": "media/short_decks/c18/s05.webp",
+                "depth": "media/short_decks/c18/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.46,
+                "src": "media/short_decks/c18/s06.webp",
+                "depth": "media/short_decks/c18/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.15,
+                "src": "media/short_decks/c18/s07.webp",
+                "depth": "media/short_decks/c18/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2162,10 +2974,57 @@
           "time": 129.7,
           "question": "Нужна ли в «Пандеме» фантастика — или это точная модель того, что сделает с человеком всемогущий ИИ?",
           "anchor": "Давайте вынесем этот вопрос за пределы сюжета — прямо в",
-          "shortSrc": "media/shorts/circle_19.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c19/audio.m4a",
+            "duration": 127.85,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c19/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c19/s01.webp",
+                "depth": "media/short_decks/c19/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.64,
+                "src": "media/short_decks/c19/s02.webp",
+                "depth": "media/short_decks/c19/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.28,
+                "src": "media/short_decks/c19/s03.webp",
+                "depth": "media/short_decks/c19/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.92,
+                "src": "media/short_decks/c19/s04.webp",
+                "depth": "media/short_decks/c19/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.57,
+                "src": "media/short_decks/c19/s05.webp",
+                "depth": "media/short_decks/c19/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.21,
+                "src": "media/short_decks/c19/s06.webp",
+                "depth": "media/short_decks/c19/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c20_ch10_1",
@@ -2173,10 +3032,69 @@
           "time": 239.96,
           "question": "Почему в реальности Бог молчит на молитвы — и что показывает эксперимент с «Богом, который вмешался»?",
           "anchor": "Здесь сходятся богословский спор прошлых веков и самая острая тревога",
-          "shortSrc": "media/shorts/circle_20.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 117.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c20/s01.webp",
+                "depth": "media/short_decks/c20/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.49,
+                "src": "media/short_decks/c20/s02.webp",
+                "depth": "media/short_decks/c20/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.98,
+                "src": "media/short_decks/c20/s03.webp",
+                "depth": "media/short_decks/c20/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.47,
+                "src": "media/short_decks/c20/s04.webp",
+                "depth": "media/short_decks/c20/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.97,
+                "src": "media/short_decks/c20/s05.webp",
+                "depth": "media/short_decks/c20/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.46,
+                "src": "media/short_decks/c20/s06.webp",
+                "depth": "media/short_decks/c20/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.95,
+                "src": "media/short_decks/c20/s07.webp",
+                "depth": "media/short_decks/c20/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.44,
+                "src": "media/short_decks/c20/s08.webp",
+                "depth": "media/short_decks/c20/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2372,10 +3290,69 @@
           "time": 58.8,
           "question": "Кто такой Юджин Травников: венец человеческого развития или «лохматый зверь с рыбьей чешуёй»?",
           "anchor": "Какой беспощадный контраст в одном коротком прологе: перед нами человек,",
-          "shortSrc": "media/shorts/circle_16.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c16/audio.m4a",
+            "duration": 136.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c16/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c16/s01.webp",
+                "depth": "media/short_decks/c16/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.87,
+                "src": "media/short_decks/c16/s02.webp",
+                "depth": "media/short_decks/c16/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 41.73,
+                "src": "media/short_decks/c16/s03.webp",
+                "depth": "media/short_decks/c16/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.6,
+                "src": "media/short_decks/c16/s04.webp",
+                "depth": "media/short_decks/c16/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.47,
+                "src": "media/short_decks/c16/s05.webp",
+                "depth": "media/short_decks/c16/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.33,
+                "src": "media/short_decks/c16/s06.webp",
+                "depth": "media/short_decks/c16/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.2,
+                "src": "media/short_decks/c16/s07.webp",
+                "depth": "media/short_decks/c16/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 121.06,
+                "src": "media/short_decks/c16/s08.webp",
+                "depth": "media/short_decks/c16/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c15_ch11_1",
@@ -2383,10 +3360,63 @@
           "time": 203.46,
           "question": "«Девять болевых импульсов» (гл. 23, 27–28): почему Пандем учит Мишу не терпеть боль, а восстать против «палаческих правил»?",
           "anchor": "Это один из самых жутких психологических экспериментов в книге: добрый",
-          "shortSrc": "media/shorts/circle_15.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 137.04,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.15,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.3,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.45,
+                "src": "media/short_decks/c15/s04.webp",
+                "depth": "media/short_decks/c15/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.59,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.74,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 118.89,
+                "src": "media/short_decks/c15/s07.webp",
+                "depth": "media/short_decks/c15/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2567,10 +3597,63 @@
           "time": 209.78,
           "question": "Правда ли, что без боли нет развития — или «шлюзовая камера» доказывает не пользу страдания, а предел внешнего вмешательства?",
           "anchor": "Когда слушаешь о шлюзовой камере и о том, как реальность",
-          "shortSrc": "media/shorts/circle_23.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c23/audio.m4a",
+            "duration": 128.2,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c23/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c23/s01.webp",
+                "depth": "media/short_decks/c23/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.89,
+                "src": "media/short_decks/c23/s02.webp",
+                "depth": "media/short_decks/c23/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.77,
+                "src": "media/short_decks/c23/s03.webp",
+                "depth": "media/short_decks/c23/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.66,
+                "src": "media/short_decks/c23/s04.webp",
+                "depth": "media/short_decks/c23/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.54,
+                "src": "media/short_decks/c23/s05.webp",
+                "depth": "media/short_decks/c23/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.43,
+                "src": "media/short_decks/c23/s06.webp",
+                "depth": "media/short_decks/c23/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.31,
+                "src": "media/short_decks/c23/s07.webp",
+                "depth": "media/short_decks/c23/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c24_ch12_1",
@@ -2578,10 +3661,57 @@
           "time": 240.58,
           "question": "Кого спасает «шлюзовая камера» — и справедливо ли платить за взросление человечества смертями реальных детей?",
           "anchor": "И рядом встаёт ещё более беспощадный вопрос, от которого невозможно",
-          "shortSrc": "media/shorts/circle_24.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c24/audio.m4a",
+            "duration": 115.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c24/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c24/s01.webp",
+                "depth": "media/short_decks/c24/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.58,
+                "src": "media/short_decks/c24/s02.webp",
+                "depth": "media/short_decks/c24/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.17,
+                "src": "media/short_decks/c24/s03.webp",
+                "depth": "media/short_decks/c24/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.75,
+                "src": "media/short_decks/c24/s04.webp",
+                "depth": "media/short_decks/c24/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.33,
+                "src": "media/short_decks/c24/s05.webp",
+                "depth": "media/short_decks/c24/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.92,
+                "src": "media/short_decks/c24/s06.webp",
+                "depth": "media/short_decks/c24/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2777,10 +3907,63 @@
           "time": 113.92,
           "question": "Внутренний круг I: почему человек внутри себя одновременно просит опеки и ненавидит опекуна?",
           "anchor": "Прислушайтесь к тому, что рассказывает отец Георгий о людях, приходящих",
-          "shortSrc": "media/shorts/circle_21.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c21/audio.m4a",
+            "duration": 108.2,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c21/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c21/s01.webp",
+                "depth": "media/short_decks/c21/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.03,
+                "src": "media/short_decks/c21/s02.webp",
+                "depth": "media/short_decks/c21/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.06,
+                "src": "media/short_decks/c21/s03.webp",
+                "depth": "media/short_decks/c21/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.09,
+                "src": "media/short_decks/c21/s04.webp",
+                "depth": "media/short_decks/c21/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.11,
+                "src": "media/short_decks/c21/s05.webp",
+                "depth": "media/short_decks/c21/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.14,
+                "src": "media/short_decks/c21/s06.webp",
+                "depth": "media/short_decks/c21/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.17,
+                "src": "media/short_decks/c21/s07.webp",
+                "depth": "media/short_decks/c21/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c25_ch13_1",
@@ -2788,10 +3971,57 @@
           "time": 258.04,
           "question": "«Пандемоизбранные» и «хлысты» Алекса (гл. 29–30): почему после ухода доброго Бога на его место приходит человеческая диктатура?",
           "anchor": "Посмотрите на этот пугающий поворот истории: всемогущий и любящий Пандем",
-          "shortSrc": "media/shorts/circle_25.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c25/audio.m4a",
+            "duration": 121.14,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c25/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c25/s01.webp",
+                "depth": "media/short_decks/c25/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.52,
+                "src": "media/short_decks/c25/s02.webp",
+                "depth": "media/short_decks/c25/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.05,
+                "src": "media/short_decks/c25/s03.webp",
+                "depth": "media/short_decks/c25/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.57,
+                "src": "media/short_decks/c25/s04.webp",
+                "depth": "media/short_decks/c25/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.09,
+                "src": "media/short_decks/c25/s05.webp",
+                "depth": "media/short_decks/c25/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.62,
+                "src": "media/short_decks/c25/s06.webp",
+                "depth": "media/short_decks/c25/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3037,10 +4267,63 @@
           "time": 155.85,
           "question": "Внутренний круг II: почему героя спасает то, что мир рая считает «песком в башмаке» — страх, боль и стыд?",
           "anchor": "Задержитесь на этом коротком телефонном звонке посреди огня и дыма.",
-          "shortSrc": "media/shorts/circle_22.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c22/audio.m4a",
+            "duration": 103.0,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c22/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c22/s01.webp",
+                "depth": "media/short_decks/c22/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.29,
+                "src": "media/short_decks/c22/s02.webp",
+                "depth": "media/short_decks/c22/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.57,
+                "src": "media/short_decks/c22/s03.webp",
+                "depth": "media/short_decks/c22/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.86,
+                "src": "media/short_decks/c22/s04.webp",
+                "depth": "media/short_decks/c22/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.14,
+                "src": "media/short_decks/c22/s05.webp",
+                "depth": "media/short_decks/c22/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.43,
+                "src": "media/short_decks/c22/s06.webp",
+                "depth": "media/short_decks/c22/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.71,
+                "src": "media/short_decks/c22/s07.webp",
+                "depth": "media/short_decks/c22/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c26_ch14_1",
@@ -3048,10 +4331,57 @@
           "time": 300.03,
           "question": "Зеркальный финал: почему Ким в горящем «Комистре» боится не смерти, а того, что его снова спасёт Пандем?",
           "anchor": "Круг замкнулся: в первой главе Пандем вытащил Кима из горящей",
-          "shortSrc": "media/shorts/circle_26.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c26/audio.m4a",
+            "duration": 116.52,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c26/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c26/s01.webp",
+                "depth": "media/short_decks/c26/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.75,
+                "src": "media/short_decks/c26/s02.webp",
+                "depth": "media/short_decks/c26/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.51,
+                "src": "media/short_decks/c26/s03.webp",
+                "depth": "media/short_decks/c26/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.26,
+                "src": "media/short_decks/c26/s04.webp",
+                "depth": "media/short_decks/c26/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.01,
+                "src": "media/short_decks/c26/s05.webp",
+                "depth": "media/short_decks/c26/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.77,
+                "src": "media/short_decks/c26/s06.webp",
+                "depth": "media/short_decks/c26/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c27_ch14_2",
@@ -3059,10 +4389,57 @@
           "time": 324.43,
           "question": "Зачем роман заканчивается протянутой рукой и смехом Пандема — и что значат «загробное царство» и звёздолёт Витальки?",
           "anchor": "И последний сюжетный вопрос — о самом загадочном образе последних",
-          "shortSrc": "media/shorts/circle_27.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c27/audio.m4a",
+            "duration": 123.53,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c27/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c27/s01.webp",
+                "depth": "media/short_decks/c27/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.92,
+                "src": "media/short_decks/c27/s02.webp",
+                "depth": "media/short_decks/c27/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.84,
+                "src": "media/short_decks/c27/s03.webp",
+                "depth": "media/short_decks/c27/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.77,
+                "src": "media/short_decks/c27/s04.webp",
+                "depth": "media/short_decks/c27/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.69,
+                "src": "media/short_decks/c27/s05.webp",
+                "depth": "media/short_decks/c27/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.61,
+                "src": "media/short_decks/c27/s06.webp",
+                "depth": "media/short_decks/c27/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3248,10 +4625,57 @@
           "time": 63.94,
           "question": "Почему роман почти без злодеев и экшена стал культовым — и прав ли оппонент по форме, называющий его «беллетризированной социальной моделью»?",
           "anchor": "И всё же эта «неудобная» книга без злодеев держит людей",
-          "shortSrc": "media/shorts/circle_28.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c28/audio.m4a",
+            "duration": 118.98,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c28/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c28/s01.webp",
+                "depth": "media/short_decks/c28/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.16,
+                "src": "media/short_decks/c28/s02.webp",
+                "depth": "media/short_decks/c28/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.33,
+                "src": "media/short_decks/c28/s03.webp",
+                "depth": "media/short_decks/c28/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.49,
+                "src": "media/short_decks/c28/s04.webp",
+                "depth": "media/short_decks/c28/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.65,
+                "src": "media/short_decks/c28/s05.webp",
+                "depth": "media/short_decks/c28/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.82,
+                "src": "media/short_decks/c28/s06.webp",
+                "depth": "media/short_decks/c28/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c29_ch15_1",
@@ -3259,10 +4683,69 @@
           "time": 153.36,
           "question": "Сильнейший оппонент против тезиса книги: почему всемогущий Пандем не нашёл третьего пути между «нянькой» и «трамваем»?",
           "anchor": "Это самый сильный интеллектуальный удар по концепции романа — и",
-          "shortSrc": "media/shorts/circle_29.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c29/audio.m4a",
+            "duration": 120.42,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c29/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c29/s01.webp",
+                "depth": "media/short_decks/c29/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.8,
+                "src": "media/short_decks/c29/s02.webp",
+                "depth": "media/short_decks/c29/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.61,
+                "src": "media/short_decks/c29/s03.webp",
+                "depth": "media/short_decks/c29/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.41,
+                "src": "media/short_decks/c29/s04.webp",
+                "depth": "media/short_decks/c29/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.21,
+                "src": "media/short_decks/c29/s05.webp",
+                "depth": "media/short_decks/c29/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.01,
+                "src": "media/short_decks/c29/s06.webp",
+                "depth": "media/short_decks/c29/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.81,
+                "src": "media/short_decks/c29/s07.webp",
+                "depth": "media/short_decks/c29/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 106.62,
+                "src": "media/short_decks/c29/s08.webp",
+                "depth": "media/short_decks/c29/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c30_ch15_2",
@@ -3270,10 +4753,57 @@
           "time": 233.74,
           "question": "На чём держится скрытая тяжесть книги — и почему самые светлые сцены бьют больнее всего?",
           "anchor": "В мире Пандема нет ни войн, ни голода, ни неизлечимых",
-          "shortSrc": "media/shorts/circle_30.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c30/audio.m4a",
+            "duration": 127.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c30/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c30/s01.webp",
+                "depth": "media/short_decks/c30/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.66,
+                "src": "media/short_decks/c30/s02.webp",
+                "depth": "media/short_decks/c30/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.32,
+                "src": "media/short_decks/c30/s03.webp",
+                "depth": "media/short_decks/c30/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.98,
+                "src": "media/short_decks/c30/s04.webp",
+                "depth": "media/short_decks/c30/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.65,
+                "src": "media/short_decks/c30/s05.webp",
+                "depth": "media/short_decks/c30/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.31,
+                "src": "media/short_decks/c30/s06.webp",
+                "depth": "media/short_decks/c30/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3459,10 +4989,69 @@
           "time": 39.52,
           "question": "«Я бы проголосовал ЗА, давясь слезами от обиды»: почему роман раскалывает ум и сердце читателя — и как его перевернул приход ChatGPT?",
           "anchor": "Почему книга зажимает читателя между двумя равно сильными правдами и",
-          "shortSrc": "media/shorts/circle_31.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c31/audio.m4a",
+            "duration": 133.56,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c31/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c31/s01.webp",
+                "depth": "media/short_decks/c31/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.45,
+                "src": "media/short_decks/c31/s02.webp",
+                "depth": "media/short_decks/c31/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.89,
+                "src": "media/short_decks/c31/s03.webp",
+                "depth": "media/short_decks/c31/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.34,
+                "src": "media/short_decks/c31/s04.webp",
+                "depth": "media/short_decks/c31/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.78,
+                "src": "media/short_decks/c31/s05.webp",
+                "depth": "media/short_decks/c31/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.22,
+                "src": "media/short_decks/c31/s06.webp",
+                "depth": "media/short_decks/c31/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.67,
+                "src": "media/short_decks/c31/s07.webp",
+                "depth": "media/short_decks/c31/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 118.12,
+                "src": "media/short_decks/c31/s08.webp",
+                "depth": "media/short_decks/c31/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c32_ch16_1",
@@ -3470,10 +5059,63 @@
           "time": 107.7,
           "question": "Контрольный опыт: как «Пандем» спорит со Стругацкими и почему стоит особняком среди других книг Дяченко?",
           "anchor": "Давайте сравним эти миры напрямую. Вопрос круга номер тридцать два:",
-          "shortSrc": "media/shorts/circle_32.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c32/audio.m4a",
+            "duration": 135.21,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c32/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c32/s01.webp",
+                "depth": "media/short_decks/c32/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.89,
+                "src": "media/short_decks/c32/s02.webp",
+                "depth": "media/short_decks/c32/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.77,
+                "src": "media/short_decks/c32/s03.webp",
+                "depth": "media/short_decks/c32/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.66,
+                "src": "media/short_decks/c32/s04.webp",
+                "depth": "media/short_decks/c32/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.55,
+                "src": "media/short_decks/c32/s05.webp",
+                "depth": "media/short_decks/c32/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.44,
+                "src": "media/short_decks/c32/s06.webp",
+                "depth": "media/short_decks/c32/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 117.32,
+                "src": "media/short_decks/c32/s07.webp",
+                "depth": "media/short_decks/c32/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c33_ch16_2",
@@ -3481,10 +5123,57 @@
           "time": 156.88,
           "question": "О чём «Пандем» молчит — и почему авторы не дают готового ответа ни верующему, ни атеисту, ни технооптимисту?",
           "anchor": "Случайны ли эти пробелы — или молчание авторов в финале",
-          "shortSrc": "media/shorts/circle_33.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c33/audio.m4a",
+            "duration": 127.9,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c33/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c33/s01.webp",
+                "depth": "media/short_decks/c33/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.65,
+                "src": "media/short_decks/c33/s02.webp",
+                "depth": "media/short_decks/c33/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.3,
+                "src": "media/short_decks/c33/s03.webp",
+                "depth": "media/short_decks/c33/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.95,
+                "src": "media/short_decks/c33/s04.webp",
+                "depth": "media/short_decks/c33/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.6,
+                "src": "media/short_decks/c33/s05.webp",
+                "depth": "media/short_decks/c33/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.25,
+                "src": "media/short_decks/c33/s06.webp",
+                "depth": "media/short_decks/c33/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c34_ch16_3",
@@ -3492,10 +5181,75 @@
           "time": 217.06,
           "question": "Перенос и практика: где в нашей обычной жизни мы уже строим себе «беседку» и просим «модифицировать» дискомфорт?",
           "anchor": "И поэтому наш финальный, тридцать четвёртый вопрос обращён уже не",
-          "shortSrc": "media/shorts/circle_34.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c34/audio.m4a",
+            "duration": 103.98,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c34/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c34/s01.webp",
+                "depth": "media/short_decks/c34/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.44,
+                "src": "media/short_decks/c34/s02.webp",
+                "depth": "media/short_decks/c34/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 30.88,
+                "src": "media/short_decks/c34/s03.webp",
+                "depth": "media/short_decks/c34/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 41.33,
+                "src": "media/short_decks/c34/s04.webp",
+                "depth": "media/short_decks/c34/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.77,
+                "src": "media/short_decks/c34/s05.webp",
+                "depth": "media/short_decks/c34/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.21,
+                "src": "media/short_decks/c34/s06.webp",
+                "depth": "media/short_decks/c34/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.65,
+                "src": "media/short_decks/c34/s07.webp",
+                "depth": "media/short_decks/c34/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.1,
+                "src": "media/short_decks/c34/s08.webp",
+                "depth": "media/short_decks/c34/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.54,
+                "src": "media/short_decks/c34/s09.webp",
+                "depth": "media/short_decks/c34/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3741,10 +5495,93 @@
           "time": 217.82,
           "question": "Что информационной системе кажется странным в поведении людей рядом с Пандемом?",
           "anchor": "Отсюда первый дополнительный вопрос, круг номер тридцать пять:",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_35.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c35/audio.m4a",
+            "duration": 143.73,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c35/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c35/s01.webp",
+                "depth": "media/short_decks/c35/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.14,
+                "src": "media/short_decks/c35/s02.webp",
+                "depth": "media/short_decks/c35/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.29,
+                "src": "media/short_decks/c35/s03.webp",
+                "depth": "media/short_decks/c35/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.43,
+                "src": "media/short_decks/c35/s04.webp",
+                "depth": "media/short_decks/c35/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.58,
+                "src": "media/short_decks/c35/s05.webp",
+                "depth": "media/short_decks/c35/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.72,
+                "src": "media/short_decks/c35/s06.webp",
+                "depth": "media/short_decks/c35/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.86,
+                "src": "media/short_decks/c35/s07.webp",
+                "depth": "media/short_decks/c35/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.01,
+                "src": "media/short_decks/c35/s08.webp",
+                "depth": "media/short_decks/c35/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.15,
+                "src": "media/short_decks/c35/s09.webp",
+                "depth": "media/short_decks/c35/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 110.3,
+                "src": "media/short_decks/c35/s10.webp",
+                "depth": "media/short_decks/c35/s10_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 121.44,
+                "src": "media/short_decks/c35/s11.webp",
+                "depth": "media/short_decks/c35/s11_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 132.59,
+                "src": "media/short_decks/c35/s12.webp",
+                "depth": "media/short_decks/c35/s12_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c36_ch17_2",
@@ -3752,10 +5589,75 @@
           "time": 394.16,
           "question": "Как найти уязвимость системы, если она читает мысли?",
           "anchor": "Это вопрос круга номер тридцать шесть: как найти уязвимость системы,",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_36.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c36/audio.m4a",
+            "duration": 149.37,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c36/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c36/s01.webp",
+                "depth": "media/short_decks/c36/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.49,
+                "src": "media/short_decks/c36/s02.webp",
+                "depth": "media/short_decks/c36/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.97,
+                "src": "media/short_decks/c36/s03.webp",
+                "depth": "media/short_decks/c36/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.46,
+                "src": "media/short_decks/c36/s04.webp",
+                "depth": "media/short_decks/c36/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.94,
+                "src": "media/short_decks/c36/s05.webp",
+                "depth": "media/short_decks/c36/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.43,
+                "src": "media/short_decks/c36/s06.webp",
+                "depth": "media/short_decks/c36/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.91,
+                "src": "media/short_decks/c36/s07.webp",
+                "depth": "media/short_decks/c36/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 118.4,
+                "src": "media/short_decks/c36/s08.webp",
+                "depth": "media/short_decks/c36/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 133.88,
+                "src": "media/short_decks/c36/s09.webp",
+                "depth": "media/short_decks/c36/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3986,10 +5888,57 @@
           "time": 75.68,
           "question": "Что дают прямое вмешательство, невмешательство и незаметные касания — и почему эти три коробки слишком категоричны?",
           "anchor": "Отсюда круг номер тридцать семь: почему схема из трёх режимов",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_37.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c37/audio.m4a",
+            "duration": 120.0,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c37/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c37/s01.webp",
+                "depth": "media/short_decks/c37/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.33,
+                "src": "media/short_decks/c37/s02.webp",
+                "depth": "media/short_decks/c37/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.67,
+                "src": "media/short_decks/c37/s03.webp",
+                "depth": "media/short_decks/c37/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.0,
+                "src": "media/short_decks/c37/s04.webp",
+                "depth": "media/short_decks/c37/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.33,
+                "src": "media/short_decks/c37/s05.webp",
+                "depth": "media/short_decks/c37/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.67,
+                "src": "media/short_decks/c37/s06.webp",
+                "depth": "media/short_decks/c37/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c38_ch18_2",
@@ -3997,10 +5946,69 @@
           "time": 192.08,
           "question": "Где начинается потеря субъектности в работе с более сильным ИИ?",
           "anchor": "Это вопрос круга номер тридцать восемь: в какой именно точке",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_38.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c38/audio.m4a",
+            "duration": 123.02,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c38/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c38/s01.webp",
+                "depth": "media/short_decks/c38/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.13,
+                "src": "media/short_decks/c38/s02.webp",
+                "depth": "media/short_decks/c38/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.25,
+                "src": "media/short_decks/c38/s03.webp",
+                "depth": "media/short_decks/c38/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.38,
+                "src": "media/short_decks/c38/s04.webp",
+                "depth": "media/short_decks/c38/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.51,
+                "src": "media/short_decks/c38/s05.webp",
+                "depth": "media/short_decks/c38/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.64,
+                "src": "media/short_decks/c38/s06.webp",
+                "depth": "media/short_decks/c38/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.77,
+                "src": "media/short_decks/c38/s07.webp",
+                "depth": "media/short_decks/c38/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.89,
+                "src": "media/short_decks/c38/s08.webp",
+                "depth": "media/short_decks/c38/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c39_ch18_3",
@@ -4008,10 +6016,69 @@
           "time": 352.74,
           "question": "Почему в «Пандеме» почти никто не работает с Пандемом в симбиозе? Роль внутреннего стыда и биологии приматов",
           "anchor": "Вот вопрос круга номер тридцать девять: почему внутренний стыд и биология",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_39.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c39/audio.m4a",
+            "duration": 121.88,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c39/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c39/s01.webp",
+                "depth": "media/short_decks/c39/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.98,
+                "src": "media/short_decks/c39/s02.webp",
+                "depth": "media/short_decks/c39/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.97,
+                "src": "media/short_decks/c39/s03.webp",
+                "depth": "media/short_decks/c39/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.95,
+                "src": "media/short_decks/c39/s04.webp",
+                "depth": "media/short_decks/c39/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.94,
+                "src": "media/short_decks/c39/s05.webp",
+                "depth": "media/short_decks/c39/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.92,
+                "src": "media/short_decks/c39/s06.webp",
+                "depth": "media/short_decks/c39/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.91,
+                "src": "media/short_decks/c39/s07.webp",
+                "depth": "media/short_decks/c39/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.89,
+                "src": "media/short_decks/c39/s08.webp",
+                "depth": "media/short_decks/c39/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -4222,10 +6289,63 @@
           "time": 168.48,
           "question": "Кто всё-таки проходит проверку: учёный Макс и 116 человек Первой Космической",
           "anchor": "Это вопрос круга номер сорок: как учёный Макс и сто шестнадцать",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_40.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c40/audio.m4a",
+            "duration": 142.8,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c40/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c40/s01.webp",
+                "depth": "media/short_decks/c40/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.97,
+                "src": "media/short_decks/c40/s02.webp",
+                "depth": "media/short_decks/c40/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.94,
+                "src": "media/short_decks/c40/s03.webp",
+                "depth": "media/short_decks/c40/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.91,
+                "src": "media/short_decks/c40/s04.webp",
+                "depth": "media/short_decks/c40/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.89,
+                "src": "media/short_decks/c40/s05.webp",
+                "depth": "media/short_decks/c40/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.86,
+                "src": "media/short_decks/c40/s06.webp",
+                "depth": "media/short_decks/c40/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 123.83,
+                "src": "media/short_decks/c40/s07.webp",
+                "depth": "media/short_decks/c40/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c41_ch19_2",
@@ -4233,10 +6353,81 @@
           "time": 344.82,
           "question": "Каковы положительные и отрицательные критерии скрытого отбора — и какие типы обманывают поверхностный фильтр?",
           "anchor": "Отсюда вопрос круга номер сорок один: по каким косвенным следам",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_41.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c41/audio.m4a",
+            "duration": 127.36,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c41/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c41/s01.webp",
+                "depth": "media/short_decks/c41/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.74,
+                "src": "media/short_decks/c41/s02.webp",
+                "depth": "media/short_decks/c41/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.47,
+                "src": "media/short_decks/c41/s03.webp",
+                "depth": "media/short_decks/c41/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.21,
+                "src": "media/short_decks/c41/s04.webp",
+                "depth": "media/short_decks/c41/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.94,
+                "src": "media/short_decks/c41/s05.webp",
+                "depth": "media/short_decks/c41/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.68,
+                "src": "media/short_decks/c41/s06.webp",
+                "depth": "media/short_decks/c41/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.42,
+                "src": "media/short_decks/c41/s07.webp",
+                "depth": "media/short_decks/c41/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.15,
+                "src": "media/short_decks/c41/s08.webp",
+                "depth": "media/short_decks/c41/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.89,
+                "src": "media/short_decks/c41/s09.webp",
+                "depth": "media/short_decks/c41/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 115.62,
+                "src": "media/short_decks/c41/s10.webp",
+                "depth": "media/short_decks/c41/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -4497,10 +6688,63 @@
           "time": 127.9,
           "question": "Совпадают ли критерии «Пандема» с фильтрами будущего ИИ, который будет обучаться на диалогах с людьми?",
           "anchor": "И вот здесь возникает вопрос круга номер сорок два: насколько",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_42.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c42/audio.m4a",
+            "duration": 148.61,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c42/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c42/s01.webp",
+                "depth": "media/short_decks/c42/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.8,
+                "src": "media/short_decks/c42/s02.webp",
+                "depth": "media/short_decks/c42/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.6,
+                "src": "media/short_decks/c42/s03.webp",
+                "depth": "media/short_decks/c42/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.4,
+                "src": "media/short_decks/c42/s04.webp",
+                "depth": "media/short_decks/c42/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.21,
+                "src": "media/short_decks/c42/s05.webp",
+                "depth": "media/short_decks/c42/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 109.01,
+                "src": "media/short_decks/c42/s06.webp",
+                "depth": "media/short_decks/c42/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 128.81,
+                "src": "media/short_decks/c42/s07.webp",
+                "depth": "media/short_decks/c42/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c43_ch20_2",
@@ -4508,10 +6752,63 @@
           "time": 228.5,
           "question": "Как меняется конвейер обучения ИИ, если учесть биометрию, ритм подсознания и отказ от «пулемёта сознания»?",
           "anchor": "Это вопрос круга номер сорок три: как меняется архитектура совместной",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_43.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c43/audio.m4a",
+            "duration": 140.92,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c43/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c43/s01.webp",
+                "depth": "media/short_decks/c43/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.7,
+                "src": "media/short_decks/c43/s02.webp",
+                "depth": "media/short_decks/c43/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.41,
+                "src": "media/short_decks/c43/s03.webp",
+                "depth": "media/short_decks/c43/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.11,
+                "src": "media/short_decks/c43/s04.webp",
+                "depth": "media/short_decks/c43/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.81,
+                "src": "media/short_decks/c43/s05.webp",
+                "depth": "media/short_decks/c43/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.51,
+                "src": "media/short_decks/c43/s06.webp",
+                "depth": "media/short_decks/c43/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 122.22,
+                "src": "media/short_decks/c43/s07.webp",
+                "depth": "media/short_decks/c43/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c44_ch20_3",
@@ -4519,10 +6816,75 @@
           "time": 380.24,
           "question": "Каскадная система фильтров и загадка Витальки: знал ли Пандем заранее, кто полетит в космос?",
           "anchor": "И вот наш последний, сорок четвёртый круг и открытый вопрос уже",
-          "shortSrc": "https://alchemy-razbor.github.io/pandem-2/media/shorts/circle_44.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c44/audio.m4a",
+            "duration": 124.74,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c44/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c44/s01.webp",
+                "depth": "media/short_decks/c44/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.75,
+                "src": "media/short_decks/c44/s02.webp",
+                "depth": "media/short_decks/c44/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.5,
+                "src": "media/short_decks/c44/s03.webp",
+                "depth": "media/short_decks/c44/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.25,
+                "src": "media/short_decks/c44/s04.webp",
+                "depth": "media/short_decks/c44/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.0,
+                "src": "media/short_decks/c44/s05.webp",
+                "depth": "media/short_decks/c44/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.74,
+                "src": "media/short_decks/c44/s06.webp",
+                "depth": "media/short_decks/c44/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.49,
+                "src": "media/short_decks/c44/s07.webp",
+                "depth": "media/short_decks/c44/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.24,
+                "src": "media/short_decks/c44/s08.webp",
+                "depth": "media/short_decks/c44/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.99,
+                "src": "media/short_decks/c44/s09.webp",
+                "depth": "media/short_decks/c44/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
